@@ -917,3 +917,4 @@
 [2026-11-25T10:16:50] style: remove trailing whitespace and format files (#1) | session: 208e7
 [2026-11-25T11:18:15] refactor: clean up code and formatting (#2) | session: da5e7
 [2026-11-25T13:32:31] chore: prune stale cache and temporary files (#3) | session: 487a0
+[2026-11-25T15:15:22] feat: add lightweight diagnostic helper (#4) | session: 9f680
