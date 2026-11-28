@@ -929,3 +929,4 @@
 [2026-11-28T10:02:59] test: update unit tests and assertions (#1) | session: cf496
 [2026-11-28T11:56:56] docs: clarify code comments and examples (#2) | session: 3701f
 [2026-11-28T14:48:41] fix: minor bug fixes and improvements (#3) | session: cb025
+[2026-11-28T17:21:37] docs: update README and usage notes (#4) | session: dca10
