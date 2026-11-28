@@ -930,3 +930,4 @@
 [2026-11-28T11:56:56] docs: clarify code comments and examples (#2) | session: 3701f
 [2026-11-28T14:48:41] fix: minor bug fixes and improvements (#3) | session: cb025
 [2026-11-28T17:21:37] docs: update README and usage notes (#4) | session: dca10
+[2026-11-28T19:27:00] test: improve test coverage and edge cases (#5) | session: c6df8
