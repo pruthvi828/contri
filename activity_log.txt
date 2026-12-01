@@ -932,3 +932,4 @@
 [2026-11-28T17:21:37] docs: update README and usage notes (#4) | session: dca10
 [2026-11-28T19:27:00] test: improve test coverage and edge cases (#5) | session: c6df8
 [2026-11-29T16:26:53] update: periodic maintenance and state sync (#1) | session: 41da0
+[2026-12-01T10:16:13] test: update unit tests and assertions (#1) | session: 2c0c4
