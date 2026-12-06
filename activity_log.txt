@@ -959,3 +959,4 @@
 [2026-12-06T17:23:17] docs: update documentation and notes (#10) | session: 3452e
 [2026-12-06T18:20:51] docs: update README and usage notes (#11) | session: 8eeee
 [2026-12-06T19:00:15] perf: general performance optimizations (#12) | session: 420f9
+[2026-12-06T19:37:51] docs: update documentation and notes (#13) | session: cbc76
