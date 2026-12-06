@@ -951,3 +951,4 @@
 [2026-12-06T11:25:33] docs: clarify code comments and examples (#2) | session: 31f53
 [2026-12-06T11:56:42] docs: clarify code comments and examples (#3) | session: 7af3d
 [2026-12-06T12:54:08] fix: handle boundary condition checks (#4) | session: a4c00
+[2026-12-06T13:46:30] feat: add lightweight diagnostic helper (#5) | session: bab4a
