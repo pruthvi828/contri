@@ -952,3 +952,4 @@
 [2026-12-06T11:56:42] docs: clarify code comments and examples (#3) | session: 7af3d
 [2026-12-06T12:54:08] fix: handle boundary condition checks (#4) | session: a4c00
 [2026-12-06T13:46:30] feat: add lightweight diagnostic helper (#5) | session: bab4a
+[2026-12-06T14:29:53] chore: prune stale cache and temporary files (#6) | session: dc90a
