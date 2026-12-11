@@ -984,3 +984,4 @@
 [2026-12-11T13:32:02] fix: handle boundary condition checks (#3) | session: 9c60d
 [2026-12-11T15:20:53] style: remove trailing whitespace and format files (#4) | session: 43fdc
 [2026-12-11T16:45:42] fix: handle boundary condition checks (#5) | session: d1920
+[2026-12-11T19:04:59] docs: update README and usage notes (#6) | session: cefa5
