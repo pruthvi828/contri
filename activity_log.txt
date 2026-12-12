@@ -987,3 +987,4 @@
 [2026-12-11T19:04:59] docs: update README and usage notes (#6) | session: cefa5
 [2026-12-11T20:43:24] update: daily progress checkpoint (#7) | session: e5a25
 [2026-12-12T09:25:02] feat: add utility helper routines (#1) | session: 55439
+[2026-12-12T17:51:34] fix: minor bug fixes and improvements (#2) | session: de6a6
