@@ -1015,3 +1015,4 @@
 [2026-12-17T15:46:49] chore: prune stale cache and temporary files (#3) | session: b1bc8
 [2026-12-17T20:11:53] fix: minor bug fixes and improvements (#4) | session: 96cc5
 [2026-12-18T10:18:35] docs: update README and usage notes (#1) | session: b2d04
+[2026-12-18T17:33:35] docs: update README and usage notes (#2) | session: 44792
