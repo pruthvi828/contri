@@ -1017,3 +1017,4 @@
 [2026-12-18T10:18:35] docs: update README and usage notes (#1) | session: b2d04
 [2026-12-18T17:33:35] docs: update README and usage notes (#2) | session: 44792
 [2026-12-19T14:57:59] docs: clarify code comments and examples (#1) | session: c1c73
+[2026-12-20T20:42:03] fix: minor bug fixes and improvements (#1) | session: 6d7aa
