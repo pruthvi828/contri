@@ -1041,3 +1041,4 @@
 [2026-12-28T17:49:53] update: periodic maintenance and state sync (#4) | session: b952d
 [2026-12-28T19:48:09] docs: update README and usage notes (#5) | session: 67997
 [2026-12-29T10:08:39] docs: clarify code comments and examples (#1) | session: 5afff
+[2026-12-29T12:21:05] feat: add lightweight diagnostic helper (#2) | session: 68714
