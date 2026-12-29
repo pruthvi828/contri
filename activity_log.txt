@@ -1044,3 +1044,4 @@
 [2026-12-29T12:21:05] feat: add lightweight diagnostic helper (#2) | session: 68714
 [2026-12-29T15:35:32] style: format code according to guidelines (#3) | session: d338d
 [2026-12-29T16:55:15] docs: update README and usage notes (#4) | session: 61410
+[2026-12-29T20:18:57] docs: update README and usage notes (#5) | session: 9a8b3
